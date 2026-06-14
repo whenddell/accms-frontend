@@ -1,0 +1,138 @@
+.ctaSection {
+  padding: 80px 1.5rem;
+  background-color: var(--color-white);
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.banner {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #172554 100%);
+  border-radius: var(--radius-lg);
+  padding: 4rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(11, 46, 138, 0.2);
+}
+
+/* Subtle University Silhouette Background Placeholder */
+.banner::before {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 50%;
+  height: 100%;
+  background-image: url('data:image/svg+xml;utf8,<svg width="400" height="200" xmlns="http://www.w3.org/2000/svg"><path d="M0 200 L50 100 L100 200 Z" fill="rgba(255,255,255,0.02)"/><path d="M80 200 L150 50 L220 200 Z" fill="rgba(255,255,255,0.03)"/><path d="M180 200 L250 80 L320 200 Z" fill="rgba(255,255,255,0.02)"/><path d="M280 200 L350 120 L400 200 Z" fill="rgba(255,255,255,0.03)"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: cover;
+  opacity: 0.6;
+  z-index: 1;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  max-width: 65%;
+}
+
+.shieldLogo {
+  width: 80px;
+  height: 90px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px 12px 40px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-white);
+  flex-shrink: 0;
+  backdrop-filter: blur(4px);
+}
+
+.textGroup h2 {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--color-white);
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+.textGroup p {
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0;
+}
+
+.btnGroup {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  gap: 1rem;
+}
+
+.btnPrimary {
+  background-color: var(--color-gold);
+  color: var(--color-gray-900);
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.btnPrimary:hover {
+  background-color: #f0c950;
+  transform: translateY(-2px);
+}
+
+.btnOutline {
+  background-color: transparent;
+  color: var(--color-white);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.btnOutline:hover {
+  border-color: var(--color-white);
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 1024px) {
+  .banner {
+    flex-direction: column;
+    text-align: center;
+    gap: 3rem;
+  }
+  .content {
+    flex-direction: column;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .btnGroup {
+    flex-direction: column;
+    width: 100%;
+  }
+  .textGroup h2 {
+    font-size: 1.75rem;
+  }
+}

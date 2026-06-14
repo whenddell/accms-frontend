@@ -1,0 +1,70 @@
+.partnersSection {
+  padding: 80px 1.5rem;
+  background-color: var(--color-gray-50);
+  text-align: center;
+  border-top: 1px solid var(--color-gray-200);
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-gray-600);
+  margin-bottom: 3rem;
+}
+
+.logoGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem 5rem;
+  margin-bottom: 4rem;
+}
+
+.partnerLogo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--color-gray-800);
+  filter: grayscale(100%) opacity(0.6);
+  transition: all 0.4s ease;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.partnerLogo:hover {
+  filter: grayscale(0%) opacity(1);
+  transform: scale(1.05);
+}
+
+/* Simulate distinct brand colors on hover using CSS variables applied inline or just specific classes if we wanted */
+.partnerLogo.ayala:hover { color: #0038A8; }
+.partnerLogo.sm:hover { color: #0047BA; }
+.partnerLogo.pldt:hover { color: #EE3124; }
+.partnerLogo.accenture:hover { color: #A100FF; }
+.partnerLogo.ibm:hover { color: #0530AD; }
+.partnerLogo.deloitte:hover { color: #86BC25; }
+
+.viewAllBtn {
+  background-color: transparent;
+  color: var(--color-primary);
+  border: 2px solid var(--color-gray-200);
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.viewAllBtn:hover {
+  border-color: var(--color-primary);
+  background-color: rgba(11, 46, 138, 0.05);
+}
